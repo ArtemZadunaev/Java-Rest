@@ -30,7 +30,7 @@
       },
       "currency": {
         "type": "string",
-        "enum": ["EUR","RUR"]
+        "enum": ["USD","RUB"]
       }
     }
   }
